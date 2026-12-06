@@ -26,7 +26,7 @@ let package = Package(
     ],
     dependencies: [
         // Both are GPL-compatible (MIT, Apache-2.0) and not virtualization products (see ADR 0006).
-        .package(url: "https://github.com/jpsim/Yams.git", exact: "6.2.2"),
+        .package(url: "https://github.com/jpsim/Yams.git", exact: "6.3.0"),
         .package(url: "https://github.com/apple/swift-argument-parser.git", exact: "1.8.2"),
     ],
     targets: [
